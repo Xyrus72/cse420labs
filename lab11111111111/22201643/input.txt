@@ -1,0 +1,29 @@
+int x, y[10];
+float z;
+
+int add(int a, int b)
+{
+	return a + b;
+}
+
+int main()
+{
+	int i, sum;
+	float f;
+	sum = 0;
+	f = 3.14159E-10 + .5;
+	for(i = 0; i < 10; i++)
+	{
+		if(i % 2 == 0)
+			sum = sum + add(i, 1);
+		else
+			sum = sum - 1;
+	}
+	while(sum > 0 && i != 3)
+	{
+		sum--;
+	}
+	y[2] = !sum;
+	printf(sum);
+	return 0;
+}
